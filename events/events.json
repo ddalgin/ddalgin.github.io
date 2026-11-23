@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T19:55:29+00:00",
+  "generated_at": "2026-11-23T23:22:00+00:00",
   "meta": {
     "max_price": 150.0,
     "days": 75,
@@ -9,30 +9,30 @@
     {
       "source": "eventbrite",
       "city": "Washington DC",
-      "ok": false,
-      "detail": "'fintech': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'fintech'",
+      "found": 18
     },
     {
       "source": "eventbrite",
       "city": "Washington DC",
-      "ok": false,
-      "detail": "'financial services': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'financial services'",
+      "found": 19
     },
     {
       "source": "eventbrite",
       "city": "Washington DC",
-      "ok": false,
-      "detail": "'banking': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'banking'",
+      "found": 19
     },
     {
       "source": "eventbrite",
       "city": "Washington DC",
-      "ok": false,
-      "detail": "'capital markets': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'capital markets'",
+      "found": 20
     },
     {
       "source": "10times",
@@ -44,30 +44,30 @@
     {
       "source": "eventbrite",
       "city": "New York City",
-      "ok": false,
-      "detail": "'fintech': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'fintech'",
+      "found": 20
     },
     {
       "source": "eventbrite",
       "city": "New York City",
-      "ok": false,
-      "detail": "'financial services': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'financial services'",
+      "found": 20
     },
     {
       "source": "eventbrite",
       "city": "New York City",
-      "ok": false,
-      "detail": "'banking': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'banking'",
+      "found": 20
     },
     {
       "source": "eventbrite",
       "city": "New York City",
-      "ok": false,
-      "detail": "'capital markets': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'capital markets'",
+      "found": 20
     },
     {
       "source": "10times",
@@ -86,30 +86,30 @@
     {
       "source": "eventbrite",
       "city": "Philadelphia",
-      "ok": false,
-      "detail": "'fintech': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'fintech'",
+      "found": 18
     },
     {
       "source": "eventbrite",
       "city": "Philadelphia",
-      "ok": false,
-      "detail": "'financial services': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'financial services'",
+      "found": 17
     },
     {
       "source": "eventbrite",
       "city": "Philadelphia",
-      "ok": false,
-      "detail": "'banking': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'banking'",
+      "found": 20
     },
     {
       "source": "eventbrite",
       "city": "Philadelphia",
-      "ok": false,
-      "detail": "'capital markets': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'capital markets'",
+      "found": 17
     },
     {
       "source": "10times",
@@ -121,30 +121,30 @@
     {
       "source": "eventbrite",
       "city": "Boston",
-      "ok": false,
-      "detail": "'fintech': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'fintech'",
+      "found": 19
     },
     {
       "source": "eventbrite",
       "city": "Boston",
-      "ok": false,
-      "detail": "'financial services': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'financial services'",
+      "found": 19
     },
     {
       "source": "eventbrite",
       "city": "Boston",
-      "ok": false,
-      "detail": "'banking': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'banking'",
+      "found": 20
     },
     {
       "source": "eventbrite",
       "city": "Boston",
-      "ok": false,
-      "detail": "'capital markets': HTTPError: HTTP Error 405: Not Allowed",
-      "found": 0
+      "ok": true,
+      "detail": "'capital markets'",
+      "found": 20
     },
     {
       "source": "10times",
@@ -154,5 +154,738 @@
       "found": 0
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "AI Finance Operations Salon",
+      "url": "https://www.eventbrite.com/e/ai-finance-operations-salon-tickets-2004414667227",
+      "start": "2026-11-23",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "The Lofts at Prince",
+      "description": "Explore where AI may support financial operations - and where human review, controls and accountability still matter.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "National Harbor Referral Partner for Financial Services",
+      "url": "https://www.eventbrite.com/e/national-harbor-referral-partner-for-financial-services-tickets-2004958491821",
+      "start": "2026-11-24",
+      "city": "Washington DC",
+      "source": "eventbrite",
+      "venue": "Hard Roc Academy \u2014 National Harbor / Oxon Hill Office",
+      "description": "An in-person workshop exploring the opportunity to become a referral partner in financial services.",
+      "price_min": null,
+      "is_free": null,
+      "score": 5,
+      "matched": [
+        "financial services"
+      ]
+    },
+    {
+      "title": "Boston AI, Tech & Finance Networking Event",
+      "url": "https://www.eventbrite.ca/e/boston-ai-tech-finance-networking-event-tickets-2004849672339",
+      "start": "2026-11-24",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "The Alley at One Post Office Square",
+      "description": "Come join us at our networking event to connect with NY Real Estate, Architecture, Interior Designers & Construction professionals!",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "NYC Real Estate & Construction Pitch & Networking Event",
+      "url": "https://www.eventbrite.com/e/nyc-real-estate-construction-pitch-networking-event-tickets-2003544598829",
+      "start": "2026-11-24",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Flairmaison Bar and Lounge",
+      "description": "Join property developers, investors & industry players for rapid-fire pitches & networking focused on real estate opportunities.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "AI TECH Startup Pitch & Investor Networking I Boston",
+      "url": "https://www.eventbrite.com/e/ai-tech-startup-pitch-investor-networking-i-boston-tickets-2004864391364",
+      "start": "2026-11-24",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Chemist Cocktail Bar",
+      "description": "A curated room for AI and Tech founders, investors, and professionals.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Investor Connect: Pitch & Networking \u2014 Boston",
+      "url": "https://www.eventbrite.com/e/investor-connect-pitch-networking-boston-tickets-2003311772439",
+      "start": "2026-11-24",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "MAST'",
+      "description": "Connect with AI & Startup founders, investors, and builders in Boston. Pitch your startup, meet investors, and build real connections.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Certified Crypto Associate | New York City",
+      "url": "https://www.eventbrite.com/e/certified-crypto-associate-new-york-city-tickets-1968880175606",
+      "start": "2026-11-25",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "New York",
+      "description": "2-hours live online training on the introduction to cryptocurrency trading!",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "trading"
+      ]
+    },
+    {
+      "title": "Lunch & Learn | Explore a Career in Financial Services",
+      "url": "https://www.eventbrite.com/e/lunch-learn-explore-a-career-in-financial-services-tickets-2002568627673",
+      "start": "2026-11-28",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "150 Grossman Dr suite 205",
+      "description": "Curious about a career in financial services? Join us for lunch, explore career opportunities, and discover how to get started!",
+      "price_min": null,
+      "is_free": null,
+      "score": 5,
+      "matched": [
+        "financial services"
+      ]
+    },
+    {
+      "title": "Washington DC Real Estate Bus Tour & Power Networking Brunch",
+      "url": "https://www.eventbrite.com/e/washington-dc-real-estate-bus-tour-power-networking-brunch-tickets-1985342457735",
+      "start": "2026-11-28",
+      "city": "Washington DC",
+      "source": "eventbrite",
+      "venue": "2461 Eisenhower Ave",
+      "description": "Tour DC investment properties, network with serious investors, and find your next deal\u2014all in one powerful bus tour experience.",
+      "price_min": null,
+      "is_free": null,
+      "score": 4,
+      "matched": [
+        "investment"
+      ]
+    },
+    {
+      "title": "NYC Finance & Tech Networking | Founders & Investors Night",
+      "url": "https://www.eventbrite.com/e/nyc-finance-tech-networking-founders-investors-night-tickets-2003512509850",
+      "start": "2026-11-29",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "The Lobby Bar & Garden",
+      "description": "Curated. Social. High-quality conversations.",
+      "price_min": null,
+      "is_free": null,
+      "score": 4,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "NYC HealthTech, MedTech Networking & Pitch Event",
+      "url": "https://www.eventbrite.com/e/nyc-healthtech-medtech-networking-pitch-event-tickets-2003831485916",
+      "start": "2026-12-01",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Fl\u00fbte Champagne Bar",
+      "description": "Come meet other tech startups, investors, and innovators, and practice your elevator pitch at our networking event!",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Boston Institutional Digital Assets Forum 2026",
+      "url": "https://www.eventbrite.com/e/boston-institutional-digital-assets-forum-2026-tickets-1993355129853",
+      "start": "2026-12-01",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Federal Reserve Plaza",
+      "description": "Boston Institutional Digital Asset Forum, where institutions and industry experts discuss digital asset adoption, regulation and innovation.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": [
+        "digital assets"
+      ]
+    },
+    {
+      "title": "Startup Tech & AI Networking in Boston",
+      "url": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-boston-tickets-2004470780062",
+      "start": "2026-12-01",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Bar Moxy",
+      "description": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Boston.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "AI & Tech Networking Event in Boston by Ascent Valley",
+      "url": "https://www.eventbrite.com/e/ai-tech-networking-event-in-boston-by-ascent-valley-tickets-2004470783071",
+      "start": "2026-12-01",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Bar Moxy",
+      "description": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Boston",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Startup & Business Networking in Boston",
+      "url": "https://www.eventbrite.com/e/startup-business-networking-in-boston-tickets-2004470787083",
+      "start": "2026-12-01",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Bar Moxy",
+      "description": "Boston startup & business networking: connect with founders, investors & entrepreneurs. Build partnerships and scale your business.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Accounting & Finance Networking Event NYC",
+      "url": "https://www.eventbrite.com/e/accounting-finance-networking-event-nyc-tickets-2003869462505",
+      "start": "2026-12-02",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "The Cloud One Lounge New York-Downtown",
+      "description": "Connect with fellow professionals in NYC to network, share ideas, and collaborate on business opportunities!",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Investor Connect: Pitch & Networking I Manhattan, New York",
+      "url": "https://www.eventbrite.com/e/investor-connect-pitch-networking-i-manhattan-new-york-tickets-2004250230392",
+      "start": "2026-12-02",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Tap Haus 33",
+      "description": "Evening designed specifically for investors, scouts, enture-ready founders and Tech enthusiasts in New York",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Investor Connect: Pitch & Deal Flow Night | NYC | Ascent Valley",
+      "url": "https://www.eventbrite.com/e/investor-connect-pitch-deal-flow-night-nyc-ascent-valley-tickets-1999718930151",
+      "start": "2026-12-02",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "American Whiskey - Midtown",
+      "description": "Pitch your company or explore businesses to invest in. Join Investor Connect in NYC for company pitches, Q&A and networking.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Tech & Business Networking Boston",
+      "url": "https://www.eventbrite.com/e/tech-business-networking-boston-tickets-2002197534724",
+      "start": "2026-12-02",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "INDUSTRY LAB",
+      "description": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Tech Networking Event by Startup Valley in Boston",
+      "url": "https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-boston-tickets-2002197973035",
+      "start": "2026-12-02",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "INDUSTRY LAB",
+      "description": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Building in Fintech: From Product to First Customers",
+      "url": "https://www.eventbrite.com/e/building-in-fintech-from-product-to-first-customers-tickets-2005100180616",
+      "start": "2026-12-03",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Luma Studios",
+      "description": "Fintech founders have to get product, compliance and trust right at the same time, often before landing a single customer.",
+      "price_min": null,
+      "is_free": null,
+      "score": 6,
+      "matched": [
+        "fintech",
+        "compliance"
+      ]
+    },
+    {
+      "title": "Turkish American Investment Outlook",
+      "url": "https://www.eventbrite.com/e/turkish-american-investment-outlook-tickets-2004911392947",
+      "start": "2026-12-03",
+      "city": "Washington DC",
+      "source": "eventbrite",
+      "venue": "Yunus Emre Institute",
+      "description": "Turkish and American experts discuss business & investment opportunities in T\u00fcrkiye and the U.S. followed by a networking session.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "investment"
+      ]
+    },
+    {
+      "title": "Affinity Group Lending (Small Business Funding Opportunity) Info Session",
+      "url": "https://www.eventbrite.com/e/affinity-group-lending-small-business-funding-opportunity-info-session-tickets-1977556993201",
+      "start": "2026-12-03",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "1301 N 2nd St",
+      "description": "Looking to get started with a new small business? Join our information session to learn about finding funding, building credit, and more!",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": [
+        "lending"
+      ]
+    },
+    {
+      "title": "Delaware Fraud Working Group Half Day Fraud Prevention Summit",
+      "url": "https://www.eventbrite.com/e/delaware-fraud-working-group-half-day-fraud-prevention-summit-tickets-2004405770617",
+      "start": "2026-12-03",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "Delaware Technical Community College - Orlando J. George Jr. Campus - Wilmington",
+      "description": "DFWG Summit unites banks, law enforcement, and government for a high\u2011impact day of learning, expert insights, and networking to fight fraud.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "AI Finance Operations Salon",
+      "url": "https://www.eventbrite.com/e/ai-finance-operations-salon-tickets-2005065462774",
+      "start": "2026-12-04",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "The Lofts at Prince",
+      "description": "Explore where AI may support financial operations - and where human review, controls and accountability still matter.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "[ibBIG] 7th Annual Holiday Celebration & Networking Party!!!",
+      "url": "https://www.eventbrite.com/e/ibbig-7th-annual-holiday-celebration-networking-party-tickets-2003247672715",
+      "start": "2026-12-06",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "Booker's Restaurant & Bar",
+      "description": "Join [ibBIG] Investment Club in celebrating the 2026 success in Investment Portfolio Growth and New & Potential Members!",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "investment"
+      ]
+    },
+    {
+      "title": "Networking Mixer | Private Equity | Venture Capital | Law | Fintech",
+      "url": "https://www.eventbrite.com/e/networking-mixer-private-equity-venture-capital-law-fintech-tickets-2003651718226",
+      "start": "2026-12-07",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Fushimi Times Square",
+      "description": "Join us for a fun Fall Networking Mixer in Midtown Manhattan -- a great opportunity to expand your community and raise capital.",
+      "price_min": null,
+      "is_free": null,
+      "score": 11,
+      "matched": [
+        "fintech",
+        "private equity",
+        "venture capital"
+      ]
+    },
+    {
+      "title": "Investor Connect: Pitch & Networking \u2014 Boston",
+      "url": "https://www.eventbrite.com/e/investor-connect-pitch-networking-boston-tickets-2004865322148",
+      "start": "2026-12-09",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Chemist Cocktail Bar",
+      "description": "A curated room for AI and Tech founders, investors, and professionals.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "2026 Wall Street Quant Awards & Generative Ai Summit @ LSEG HQ",
+      "url": "https://www.eventbrite.com/e/2026-wall-street-quant-awards-generative-ai-summit-lseg-hq-tickets-1998514397361",
+      "start": "2026-12-10",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "26 Liberty St",
+      "description": "Join us in 2026 for the Wall Street Quant Awards & AI Conference\u2014where finance meets cutting-edge AI live!",
+      "price_min": null,
+      "is_free": null,
+      "score": 8,
+      "matched": [
+        "finance",
+        "wall street",
+        "quant"
+      ]
+    },
+    {
+      "title": "Mix & Jingle 2026",
+      "url": "https://www.eventbrite.com/e/mix-jingle-2026-tickets-2002940087720",
+      "start": "2026-12-11",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "PNC Bank Building",
+      "description": "Holiday networking mixer hosted by PNC.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "NYC Future Tech: Startups & Digital Innovation Networking Mixer",
+      "url": "https://www.eventbrite.com/e/nyc-future-tech-startups-digital-innovation-networking-mixer-tickets-2004513358415",
+      "start": "2026-12-15",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "832 8th Ave",
+      "description": "Where bold ideas, emerging technologies and ambitious people come together.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "NYC Tech Startups, Investors, Experts Networking & Pitch Event",
+      "url": "https://www.eventbrite.com/e/nyc-tech-startups-investors-experts-networking-pitch-event-tickets-2004582862303",
+      "start": "2026-12-15",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "The Three Monkeys",
+      "description": "Connect with tech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "'Twas the Night Before Closing: A Holiday Real Estate Affair",
+      "url": "https://www.eventbrite.com/e/twas-the-night-before-closing-a-holiday-real-estate-affair-tickets-2005147246391",
+      "start": "2026-12-15",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "The Pyramid Club",
+      "description": "A holiday night at the Pyramid Club where Philly's real estate community gathers for The Table Talk on homeownership and investment.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": [
+        "investment"
+      ]
+    },
+    {
+      "title": "Finance Networking Event in Philadelphia",
+      "url": "https://www.eventbrite.com/e/finance-networking-event-in-philadelphia-tickets-2003033325597",
+      "start": "2026-12-16",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "Craft Hall",
+      "description": "A fun networking event for those in the finance industry looking to expand their connections.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Certified DeFi Associate | Washington DC",
+      "url": "https://www.eventbrite.com/e/certified-defi-associate-washington-dc-tickets-1968874559809",
+      "start": "2026-12-16",
+      "city": "Washington DC",
+      "source": "eventbrite",
+      "venue": "Washington DC",
+      "description": "2-hours live online training to get you started on DeFi (Decentralized Finance)",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Certified DeFi Associate | New York City",
+      "url": "https://www.eventbrite.com/e/certified-defi-associate-new-york-city-tickets-1968877255873",
+      "start": "2026-12-16",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "New York",
+      "description": "2-hours live online training to get you started on DeFi (Decentralized Finance)",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Certified DeFi Associate | Boston",
+      "url": "https://www.eventbrite.com/e/certified-defi-associate-boston-tickets-2003383258255",
+      "start": "2026-12-16",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Boston",
+      "description": "2-hours live online training to get you started on DeFi (Decentralized Finance)",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "ESFP 9th Annual Dinner Gala - AI & Cybersecurity: the Future of Finance",
+      "url": "https://www.eventbrite.com/e/esfp-9th-annual-dinner-gala-ai-cybersecurity-the-future-of-finance-tickets-2005159453904",
+      "start": "2026-12-19",
+      "city": "Washington DC",
+      "source": "eventbrite",
+      "venue": "Hilton Alexandria Mark Center",
+      "description": "ESFP's 8th annual conference. Theme: When IT meets Finance",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Finance and Business Networking | Elevating Your Potential - DC",
+      "url": "https://www.eventbrite.com/e/finance-and-business-networking-elevating-your-potential-dc-tickets-2001891017924",
+      "start": "2026-12-23",
+      "city": "Washington DC",
+      "source": "eventbrite",
+      "venue": "Mr. Smith's of Georgetown",
+      "description": "Strive welcomes you to 'Finance and Business Networking', an event for tenured and newcomers at Mr. Smith's! Event is 21+. Limited Tickets.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Finance and Business Networking | Elevating Your Potential - Philadelphia",
+      "url": "https://www.eventbrite.com/e/finance-and-business-networking-elevating-your-potential-philadelphia-tickets-2001900986741",
+      "start": "2026-12-23",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "Devil's Alley Bar & Grill",
+      "description": "Strive welcomes you to 'Finance and Business Networking', an event for tenured and newcomers at Devil's Alley! Limited Tickets.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Blockchain & Business Networking | Elevating Your Potential - Philadelphia",
+      "url": "https://www.eventbrite.com/e/blockchain-business-networking-elevating-your-potential-philadelphia-tickets-2001900993762",
+      "start": "2026-12-23",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "Devil's Alley Bar & Grill",
+      "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Devil's Alley! Limited Tickets.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Boston AI, Tech & Finance Networking Event",
+      "url": "https://www.eventbrite.ca/e/boston-ai-tech-finance-networking-event-tickets-2005031246432",
+      "start": "2026-12-25",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Bar Moxy",
+      "description": "Meet Established Professionals In Tech & Finance!",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Haiti Tech Summit 10th Annual Edition (UNGA Week)",
+      "url": "https://www.eventbrite.com/e/haiti-tech-summit-10th-annual-edition-unga-week-tickets-1985988046709",
+      "start": "2026-12-29",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "New York",
+      "description": "Deemed the \u201cDavos of the Caribbean\u201dHaiti Tech Summit brings together thousands of entrepreneurs, investors, pioneers, and creatives together",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Finance and Business Networking | Elevating Your Potential - Boston",
+      "url": "https://www.eventbrite.com/e/finance-and-business-networking-elevating-your-potential-boston-tickets-2002454485270",
+      "start": "2026-12-30",
+      "city": "Boston",
+      "source": "eventbrite",
+      "venue": "Chemist Cocktail Bar",
+      "description": "Strive welcomes you to 'Finance and Business Networking', an event for tenured and newcomers at Chemist! Event is 21+. Limited Tickets.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "finance"
+      ]
+    },
+    {
+      "title": "THE REAL ESTATE LENDING & CAPITAL WORKSHOP - 3 CE CREDITS FOR RE AGENTS",
+      "url": "https://www.eventbrite.com/e/the-real-estate-lending-capital-workshop-3-ce-credits-for-re-agents-tickets-2002231446154",
+      "start": "2027-01-09",
+      "city": "Philadelphia",
+      "source": "eventbrite",
+      "venue": "Keller Williams Realty",
+      "description": "Join us in person to master real estate lending and capital tricks, boost your investing game!",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": [
+        "lending"
+      ]
+    },
+    {
+      "title": "Tech Startup Networking Brooklyn - Series A / Venture Capital Networking Event",
+      "url": "https://www.eventbrite.co.uk/e/tech-startup-networking-brooklyn-series-a-venture-capital-networking-event-tickets-2001176972194",
+      "start": "2027-01-12",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Black Forest Brooklyn - Smith Street",
+      "description": "Tech Startup Networking Brooklyn - Series A / Venture Capital Scale up Networking Event",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "venture capital"
+      ]
+    },
+    {
+      "title": "NYC Real Estate & Construction Pitch & Networking Event",
+      "url": "https://www.eventbrite.com/e/nyc-real-estate-construction-pitch-networking-event-tickets-2005077704389",
+      "start": "2027-01-12",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "The Three Monkeys",
+      "description": "Join property developers, investors & industry players for rapid-fire pitches & networking focused on real estate opportunities.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Queens Banking Breakfast 2027",
+      "url": "https://www.eventbrite.com/e/queens-banking-breakfast-2027-tickets-2003966683295",
+      "start": "2027-01-13",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Terrace On The Park",
+      "description": "Join leaders from banking, business, and the community to discuss the state of banking and capital access in the World's Borough.",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "banking"
+      ]
+    },
+    {
+      "title": "New York Trading, Finance And Banking - Professional Networking Affair",
+      "url": "https://www.eventbrite.com/e/new-york-trading-finance-and-banking-professional-networking-affair-tickets-2003420025226",
+      "start": "2027-01-18",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Dawson 39 Restaurant & Bar",
+      "description": "New York Trading, Finance & Banking - Professional Networking Affair",
+      "price_min": null,
+      "is_free": null,
+      "score": 8,
+      "matched": [
+        "banking",
+        "trading",
+        "finance"
+      ]
+    },
+    {
+      "title": "Real Estate Networking NYC Financial District | Property Deal Network PDN",
+      "url": "https://www.eventbrite.co.uk/e/real-estate-networking-nyc-financial-district-property-deal-network-pdn-tickets-1999155125797",
+      "start": "2027-01-19",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Wall Street",
+      "description": "Free monthly real estate networking meetup in New York Financial District. Bring a deal, find capital, JV partners, agents, lenders.",
+      "price_min": null,
+      "is_free": null,
+      "score": 2,
+      "matched": []
+    },
+    {
+      "title": "Artemis ILS NYC 2027",
+      "url": "https://www.eventbrite.co.uk/e/artemis-ils-nyc-2027-tickets-2001775187472",
+      "start": "2027-02-05",
+      "city": "New York City",
+      "source": "eventbrite",
+      "venue": "Convene",
+      "description": "Artemis ILS NYC 2027: A forward-looking insurance-linked securities (ILS) conference in New York. Info: https://www.artemis.bm/ils-nyc-2027/",
+      "price_min": null,
+      "is_free": null,
+      "score": 3,
+      "matched": [
+        "insurance"
+      ]
+    }
+  ]
 }
