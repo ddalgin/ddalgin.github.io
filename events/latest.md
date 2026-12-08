@@ -1,6 +1,6 @@
 # FinServ Events Digest
 
-_Generated 2026-12-04 07:29 UTC · window: next 75 days · max ticket $150_
+_Generated 2026-12-08 01:13 UTC · window: next 75 days · max ticket $150_
 
 ## Washington DC (0)
 
