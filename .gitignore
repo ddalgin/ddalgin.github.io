@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# Family tree research: private, never commit (this repo is public)
+records/
+family-tree/
